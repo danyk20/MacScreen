@@ -17,15 +17,15 @@
     "verify": "npm run check && npm run build && npm run validate && npm run a11y"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.6",
-    "astro": "^7.4.13"
+    "@astrojs/sitemap": "^3.7.7",
+    "astro": "^7.4.14"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@axe-core/playwright": "^4.14.0",
+    "@axe-core/playwright": "^4.14.1",
     "@lhci/cli": "^0.16.1",
-    "html-validate": "^11.21.1",
-    "playwright-core": "^1.65.1",
+    "html-validate": "^11.26.0",
+    "playwright-core": "^1.65.2",
     "typescript": "^6.0.3"
   }
 }
